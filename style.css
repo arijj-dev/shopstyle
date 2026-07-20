@@ -1,0 +1,9 @@
+:root {
+  --noir: #1F1F1F;
+  --blanc: #FFFFFF;
+  --beige: #F8F5F2;
+  --gris: #6B7280;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; color: var(--noir); }
